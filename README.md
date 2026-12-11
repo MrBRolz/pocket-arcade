@@ -4,7 +4,7 @@
 
 Describe a tiny game, play the result, tune the rules, then share a playable link or download a standalone offline game.
 
-[Open the app](https://pocket-arcade-mrbrolz.glazeddog2.chatgpt.site) · [Quest #20021](https://github.com/pollinations/pollinations/issues/20021)
+[Open the app](https://pocket-arcade-mrbrolz.glazeddog2.chatgpt.site) · [Catalog submission](https://github.com/pollinations/pollinations/issues/21907)
 
 ## Use it
 
