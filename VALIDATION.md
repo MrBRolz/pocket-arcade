@@ -12,7 +12,7 @@ Provider availability and pricing can change. Tests do not guarantee future mode
 
 ## Submission recheck
 
-- The public app and its JavaScript/CSS assets were checked again over HTTPS. The deployed code matches this repository's `dist/` files.
+- The public app and its JavaScript/CSS assets were checked again over HTTPS. All deployed JavaScript/CSS match this repository’s `dist/` files; the HTML contains the same application markup with a hosting-added Cloudflare script appended.
 - The live model endpoint returns `id: openai/gpt-5.4-nano`, `paid_only: false`, and `/v1/chat/completions` support; the refreshed response extract is in `model-verification.json`.
 - The README badge links to Pollinations; `dist/index.html` loads the official pinned Connect component. The generation handler in `dist/app.js` passes `connect.apiKey` to `chat()`, which posts the model and messages to `gen.pollinations.ai/v1/chat/completions` in `dist/core.js`.
 - All seven Node tests pass. The previously recorded real OAuth/generation test and exported game remain the end-to-end evidence; this recheck did not make a new paid generation request.
