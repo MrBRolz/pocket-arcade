@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-11T05:33:25.572929+00:00",
+  "source": "https://gen.pollinations.ai/v1/models",
+  "model": {
+    "id": "openai/gpt-5.4-nano",
+    "paid_only": false,
+    "type": null,
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/text",
+      "/text/{prompt}",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000015",
+      "promptCachedTokens": "0.000000015",
+      "completionTextTokens": "0.0000009375"
+    }
+  }
+}
