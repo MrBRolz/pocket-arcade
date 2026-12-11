@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "title": "Mooncatcher: Orbit Harvest",
+  "mode": "catch",
+  "objective": "Catch 15 🌙 in 60 seconds. Avoid 🗑️. You have three lives.",
+  "seconds": 60,
+  "target": 15,
+  "player": "🧑‍🚀",
+  "collectible": "🌙",
+  "hazard": "🗑️",
+  "background": "#050814",
+  "accent": "#7C4DFF",
+  "speed": 260,
+  "hazards": 4,
+  "seed": 4829137
+}

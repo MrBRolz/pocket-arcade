@@ -14,7 +14,7 @@ export function validateDesign(v) {
 		throw new Error(
 			"The model returned an unsupported game. Try a collecting, catching or dodging idea.",
 		);
-	return {
+	const result = {
 		version: 1,
 		title: label(v.title, "Tiny game", 60),
 		mode: v.mode,
@@ -34,6 +34,8 @@ export function validateDesign(v) {
 		hazards: Math.round(clamp(v.hazards, 0, 8, 3)),
 		seed: Math.round(clamp(v.seed, 1, 2147483646, 92417)),
 	};
+	result.objective = `${result.mode === "dodge" ? `Survive for ${result.seconds} seconds.` : `${result.mode === "catch" ? "Catch" : "Collect"} ${result.target} ${result.collectible} in ${result.seconds} seconds.`} ${result.hazards ? `Avoid ${result.hazard}. You have three lives.` : "No hazards this round."}`;
+	return result;
 }
 export const sample = validateDesign({
 	title: "Mooncatch",
